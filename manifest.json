@@ -1,0 +1,8 @@
+{
+  "name": "Магистраль и искры",
+  "short_name": "Магистраль",
+  "start_url": "./index.html",
+  "display": "fullscreen",
+  "background_color": "#0b1018",
+  "theme_color": "#0b1018"
+}
